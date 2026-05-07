@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoltKids | Future Rides</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">VOLT<span>KIDS</span></div>
+            <div class="nav-icons">
+                <i class="fas fa-user-astronaut"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1 class="font-ngaco">THE FUTURE <br> IS GREEN</h1>
+                <p>Fast as a comet, safe as home.</p>
+                <button id="boostBtn" onclick="boostBike()">
+                    <i class="fas fa-bolt"></i> ACTIVATE TURBO
+                </button>
+            </div>
+
+            <div class="bike-container">
+                <div id="mainBike" class="bike-icon">
+                    <i class="fas fa-motorcycle"></i>
+                    <div class="speed-lines">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-grid">
+            <div class="card">
+                <i class="fas fa-microchip"></i>
+                <h3>AI BRAIN</h3>
+                <p>Smart sensors keep you steady.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-battery-half"></i>
+                <h3>SUPER CHARGE</h3>
+                <p>10 mins charge = 2 hours fun.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
